@@ -35,7 +35,7 @@ export const articles: Article[] = [
   },
   {
     slug: "surfing-san-diego",
-    title: "Surfing in San Diego",
+    title: "Surfing in San Diego Now",
     excerpt: "Dawn patrol at the break, wetsuit still cold from yesterday.",
     heroImage: "https://images.unsplash.com/photo-1502680390469-be75c86b636f?w=1200&q=80",
     body: [

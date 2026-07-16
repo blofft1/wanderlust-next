@@ -43,6 +43,16 @@ export const articles: Article[] = [
       "We paddled out at first light and traded waves until our arms gave out.",
     ],
   },
+   {
+    slug: "surfing-san-diego",
+    title: "Surfing in San Diego Now",
+    excerpt: "Dawn patrol at the break, wetsuit still cold from yesterday.",
+    heroImage: "https://images.unsplash.com/photo-1502680390469-be75c86b636f?w=1200&q=80",
+    body: [
+      "San Diego wakes up early when the swell is good.",
+      "We paddled out at first light and traded waves until our arms gave out.",
+    ],
+  },
 ];
 
 // Helper: find one article by its slug

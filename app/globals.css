@@ -25,6 +25,32 @@ main { min-height: 70vh; }
 .logo { font-weight: 800; font-size: 1.3rem; letter-spacing: -0.02em; }
 .site-header nav a { margin-left: 1.25rem; color: var(--muted); }
 .site-header nav a:hover { color: var(--accent); }
+/* --- Auth + dashboard (Lab 4) --- */
+.auth { max-width: 420px; margin: 3rem auto; padding: 0 1rem; }
+.auth h1 { margin-bottom: .25rem; }
+.muted { color: var(--muted); }
+.auth-error { color: #b00020; background: #fde8ea; padding: .6rem .8rem; border-radius: 8px; }
+.auth-form { display: flex; flex-direction: column; gap: 1rem; margin-top: 1.5rem; }
+.auth-form label { display: flex; flex-direction: column; gap: .35rem; font-weight: 600; }
+.auth-form input { padding: .6rem .7rem; border: 1px solid #d9d5cc; border-radius: 8px; font-size: 1rem; }
+.auth-form button, .save-btn, .link-btn {
+  cursor: pointer; font: inherit;
+}
+.auth-form button {
+  background: var(--accent); color: #fff; border: none; border-radius: 8px;
+  padding: .7rem 1rem; font-weight: 700;
+}
+.dashboard { max-width: var(--maxw); margin: 2rem auto; padding: 0 1rem; }
+.dashboard-header { display: flex; align-items: center; justify-content: space-between; }
+.link-btn { background: none; border: none; color: var(--muted); text-decoration: underline; }
+.trip-list { list-style: none; padding: 0; }
+.trip-row {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: .9rem 1rem; background: #fff; border-radius: 10px; margin-bottom: .6rem;
+  box-shadow: 0 1px 3px rgba(0,0,0,.06);
+}
+.save-btn { background: #fff; border: 1px solid #d9d5cc; border-radius: 999px; padding: .4rem .9rem; }
+.save-btn.is-saved { background: var(--accent); color: #fff; border-color: var(--accent); }
 
 /* Hero */
 .hero {
@@ -59,6 +85,8 @@ main { min-height: 70vh; }
 .article-hero { width: 100%; height: 360px; object-fit: cover; border-radius: 16px; margin-bottom: 1.5rem; }
 .article h1 { font-size: 2.5rem; letter-spacing: -0.03em; margin: 0 0 1rem; }
 .article p { font-size: 1.15rem; }
+
+
 
 /* Footer */
 .site-footer { max-width: var(--maxw); margin: 3rem auto 0; padding: 2rem 1rem; border-top: 1px solid #e6e3dc; color: var(--muted); }

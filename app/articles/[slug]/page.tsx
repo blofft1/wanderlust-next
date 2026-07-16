@@ -8,13 +8,16 @@ export function generateStaticParams() {
 }
 
 // Set the browser tab title per article.
-export function generateMetadata({ params }: { params: { slug: string } }) {
-  const article = getArticle(params.slug);
+// Next.js 16: `params` is a Promise and must be awaited.
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const article = getArticle(slug);
   return { title: article ? `${article.title} — Wanderlust` : "Not found" };
 }
 
-export default function ArticlePage({ params }: { params: { slug: string } }) {
-  const article = getArticle(params.slug);
+export default async function ArticlePage({ params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const article = getArticle(slug);
   if (!article) notFound();
 
   return (
